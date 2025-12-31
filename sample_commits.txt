@@ -1,0 +1,4 @@
+feat: add release gate for integration tests
+fix: handle empty commit file gracefully
+perf: speed up changelog generation
+docs: add release runbook
